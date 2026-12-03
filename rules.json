@@ -1,0 +1,21 @@
+{
+  "_来源": "低位高质量框架（skills/research-low-position-us-stocks）的基础版：P 位置 ∧ ¬X 追高 ∧ Q 底线（不萎缩、不烧钱）过门槛，再按 score-low-quality.ps1 的综合分（流动性/质量/买方/估值）排序",
+  "min_mcap_usd": 2000000000,
+  "p_dd52_min": -0.65,
+  "p_dd52_max": -0.15,
+  "p_above_low_max": 0.8,
+  "p_dd60_alt": -0.25,
+  "min_avg_dollar_volume": 20000000,
+  "liquidity_tiers": {
+    "优选": 500000000,
+    "核心": 250000000,
+    "研究": 50000000
+  },
+  "min_rev_growth_pct": 0,
+  "require_positive_ttm_fcf": true,
+  "exclude_sectors": [
+    "Finance",
+    "Real Estate"
+  ],
+  "_说明": "所有门槛都在这里，改数字就行，不用动代码。"
+}
